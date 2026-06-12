@@ -9,6 +9,17 @@
   <body>
     <main class="app-shell">
       <section class="screen start-screen is-active" id="startScreen" aria-labelledby="gameTitle">
+        <div class="start-orbit start-orbit-one" aria-hidden="true"></div>
+        <div class="start-orbit start-orbit-two" aria-hidden="true"></div>
+        <div class="start-sparks" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
         <div class="hero-art" aria-hidden="true">
           <div class="hero-pig">
             <span class="ear ear-left"></span>
@@ -19,10 +30,10 @@
         </div>
 
         <div class="start-copy">
-          <p class="eyebrow">Cute 2D launch game</p>
+          <p class="eyebrow">Deluxe launch ritual</p>
           <h1 id="gameTitle">Piggy Launch</h1>
-          <p class="subtitle">Hold, aim, release, and smash the target!</p>
-          <button class="primary-button" id="startButton" type="button">Start Game</button>
+          <p class="subtitle">One pig. One launch. One glorious smash.</p>
+          <button class="primary-button ritual-button" id="startButton" type="button">Start Game</button>
         </div>
 
         <div class="how-to-play" aria-labelledby="howToPlayTitle">
@@ -49,6 +60,9 @@
             </div>
             <button class="icon-button" id="resetButton" type="button" aria-label="Reset level" title="Reset level">
               Reset
+            </button>
+            <button class="icon-button" id="muteButton" type="button" aria-label="Mute sound" title="Mute sound">
+              Sound On
             </button>
           </div>
         </header>
@@ -77,8 +91,10 @@
 
       <section class="screen complete-screen" id="completeScreen" aria-labelledby="completeTitle">
         <div class="complete-card">
-          <p class="eyebrow">Level cleared</p>
+          <div class="complete-sigil" id="completeSigil" aria-hidden="true">♕</div>
+          <p class="eyebrow">Ritual complete</p>
           <h2 id="completeTitle">Target smashed!</h2>
+          <p class="ceremony-line" id="ceremonyLine">Crowned in One Strike</p>
           <p class="complete-summary">
             Final launches: <strong id="finalAttempts">1</strong>
           </p>
